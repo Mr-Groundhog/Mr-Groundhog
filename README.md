@@ -36,8 +36,8 @@
 
 | 仓库名称 | 项目简介 | GitHub Stars |
 | :--- | :--- | :--- |
-| [hog-api-gateway](https://github.com/Mr-Groundhog/hog-api-gateway) | 基于 NewAPI 二次开发的大模型 AI 网关调度系统，实现多模型统一接入、智能调度与权限管理。 |[![GitHub stars](https://img.shields.io/github/stars/Mr-Groundhog/hog-api-gateway?label=%E2%98%85&labelColor=yellow&color=brightgreen&style=flat)](https://github.com/Mr-Groundhog/hog-api-gateway/stargazers)|
-
+| [hog-api-gateway](https://github.com/Mr-Groundhog/hog-api-gateway) | 基于 NewAPI 二次开发的大模型 AI 网关调度系统，实现多模型统一接入、智能调度与权限管理。 | [![GitHub stars](https://img.shields.io/github/stars/Mr-Groundhog/hog-api-gateway?label=%E2%98%85&labelColor=yellow&color=brightgreen&style=flat)](https://github.com/Mr-Groundhog/hog-api-gateway/stargazers) |
+| [cf_shield](https://github.com/Mr-Groundhog/cf_shield) | — | [![GitHub stars](https://img.shields.io/github/stars/Mr-Groundhog/cf_shield?label=%E2%98%85&labelColor=yellow&color=brightgreen&style=flat)](https://github.com/Mr-Groundhog/cf_shield/stargazers) |
 
 
 ## 最近在忙
