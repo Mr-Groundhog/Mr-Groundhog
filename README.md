@@ -32,7 +32,7 @@
 `Python` · `Java` · `Go` · `JavaScript` · `TypeScript` · `React` · `Vue`
 
 
-## 🚀 项目
+## 项目
 
 ### 🐗 [hog-api-gateway](https://github.com/Mr-Groundhog/hog-api-gateway)
 
