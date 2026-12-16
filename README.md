@@ -45,12 +45,7 @@
 
 ## GitHub 贡献热力图
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-          srcset="https://raw.githubusercontent.com/Mr-Groundhog/Mr-Groundhog/output/github-snake-dark.svg">
-  <img alt="Mr-Groundhog 的 GitHub 贡献贪吃蛇动画"
-       src="https://raw.githubusercontent.com/Mr-Groundhog/Mr-Groundhog/output/github-snake.svg">
-</picture>
+![Mr-Groundhog 的 GitHub 贡献贪吃蛇动画](https://raw.githubusercontent.com/Mr-Groundhog/Mr-Groundhog/output/github-snake.svg)
 
 ---
 
