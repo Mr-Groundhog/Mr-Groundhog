@@ -31,34 +31,19 @@
 
 `Python` · `Java` · `Go` · `JavaScript` · `TypeScript` · `React` · `Vue`
 
-## 🚀 代表项目
 
-<table>
-  <tr>
-    <td>
-      <h3>
-        <a href="https://github.com/Mr-Groundhog/hog-api-gateway">
-          🐗 hog-api-gateway
-        </a>
-      </h3>
+## 🚀 项目
 
-      <p>
-        基于 NewAPI 二次开发的大模型 AI 网关调度系统，
-        实现多模型统一接入、智能调度与权限管理。
-      </p>
+### 🐗 [hog-api-gateway](https://github.com/Mr-Groundhog/hog-api-gateway)
 
-      <p>
-        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
-        <img src="https://img.shields.io/badge/LLM-Gateway-6366F1?style=flat-square" alt="LLM Gateway">
-        <img src="https://img.shields.io/badge/Status-Active-22C55E?style=flat-square" alt="Active">
-      </p>
+> 基于 NewAPI 二次开发的大模型 AI 网关调度系统，实现多模型统一接入、智能调度与权限管理。
 
-      <a href="https://github.com/Mr-Groundhog/hog-api-gateway">
-        查看项目 →
-      </a>
-    </td>
-  </tr>
-</table>
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![LLM Gateway](https://img.shields.io/badge/LLM-Gateway-6366F1?style=flat-square)
+
+**项目亮点：** 多模型统一接入 · 智能调度 · 权限管理
+
+[查看项目 →](https://github.com/Mr-Groundhog/hog-api-gateway)
 
 ## 最近在忙
 
