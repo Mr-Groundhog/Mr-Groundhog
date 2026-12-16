@@ -31,11 +31,34 @@
 
 `Python` · `Java` · `Go` · `JavaScript` · `TypeScript` · `React` · `Vue`
 
-## 精选项目
+## 🚀 代表项目
 
-### [hog-api-gateway](https://github.com/Mr-Groundhog/hog-api-gateway)
+<table>
+  <tr>
+    <td>
+      <h3>
+        <a href="https://github.com/Mr-Groundhog/hog-api-gateway">
+          🐗 hog-api-gateway
+        </a>
+      </h3>
 
-基于 NewAPI 二次开发的大模型 AI 网关调度系统，实现多模型统一接入、智能调度与权限管理，部署轻量高效，适用于个人技术学习及公益 AI 站点等非商业场景。
+      <p>
+        基于 NewAPI 二次开发的大模型 AI 网关调度系统，
+        实现多模型统一接入、智能调度与权限管理。
+      </p>
+
+      <p>
+        <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go">
+        <img src="https://img.shields.io/badge/LLM-Gateway-6366F1?style=flat-square" alt="LLM Gateway">
+        <img src="https://img.shields.io/badge/Status-Active-22C55E?style=flat-square" alt="Active">
+      </p>
+
+      <a href="https://github.com/Mr-Groundhog/hog-api-gateway">
+        查看项目 →
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## 最近在忙
 
