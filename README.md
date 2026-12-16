@@ -38,12 +38,7 @@
 
 > 基于 NewAPI 二次开发的大模型 AI 网关调度系统，实现多模型统一接入、智能调度与权限管理。
 
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![LLM Gateway](https://img.shields.io/badge/LLM-Gateway-6366F1?style=flat-square)
 
-**项目亮点：** 多模型统一接入 · 智能调度 · 权限管理
-
-[查看项目 →](https://github.com/Mr-Groundhog/hog-api-gateway)
 
 ## 最近在忙
 
